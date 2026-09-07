@@ -70,6 +70,8 @@ class FormieAddressNLAutocomplete {
 				this.getAddress();
 			});
 		});
+
+		this.getAddress();
 	}
 
 	public setExtendedInputFieldVisiblility(visible: boolean) {

@@ -36,7 +36,7 @@ window.FormieAddressNLAutocomplete = class {
 			e?.addEventListener("input", () => {
 				this.getAddress();
 			});
-		}));
+		}), this.getAddress());
 	}
 	setExtendedInputFieldVisiblility(e) {
 		[
